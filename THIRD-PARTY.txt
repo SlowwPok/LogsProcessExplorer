@@ -1,0 +1,47 @@
+Logs includes or downloads the following third-party software.
+Logs itself is under the MIT License (see LICENSE).
+
+Windows installer
+-----------------
+PresentMon (PresentMon.exe)
+  Intel Corporation, MIT License.
+  https://github.com/GameTechDev/PresentMon
+  Reads frame times of the running game. Shipped unchanged.
+
+PawnIO module IntelMSR (IntelMSR.bin)
+  namazso, GNU Lesser General Public License 2.1.
+  https://github.com/namazso/PawnIO.Modules
+  Shipped unchanged. Reads CPU temperature and power registers through the
+  PawnIO driver below.
+
+PawnIO driver (downloaded during setup, not shipped)
+  namazso, GNU General Public License 2.0 or later, with an exception for
+  programs that use PawnIO only through its device I/O control interface,
+  as Logs does. Source: https://github.com/namazso/PawnIO
+  The installer offers it, ticked by default, and the app can install it
+  later. Both download PawnIO's official signed setup, version 2.2.0, from
+  https://github.com/namazso/PawnIO.Setup/releases and run it only if its
+  SHA-256 matches the one pinned in Logs. The setup program itself is not
+  passed on with Logs: PawnIO publishes no licence for it. PawnIO stays
+  installed when Logs is removed; it is listed as its own app in Windows.
+
+Rust crates
+  The app and the service are built from crates on crates.io under MIT,
+  Apache-2.0 or similar licenses. The full list is in app/Cargo.lock;
+  `cargo about` or `cargo license` prints each crate's license.
+
+Board firmware
+--------------
+Arduino core for the ESP32, Espressif Systems, LGPL-2.1.
+ESP-IDF, Espressif Systems, Apache-2.0.
+ESPAsyncWebServer and AsyncTCP, ESP32Async contributors, LGPL-3.0.
+ArduinoJson, Benoit Blanchon, MIT License.
+
+The firmware is built from the source in firmware/ of this repository, so
+anyone can rebuild it with changed versions of these libraries.
+
+Phone page
+----------
+Fira Sans Condensed and Fira Sans Extra Condensed fonts,
+The Mozilla Foundation and Telefonica S.A., SIL Open Font License 1.1
+(web/fonts/OFL.txt).

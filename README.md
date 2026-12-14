@@ -63,7 +63,7 @@ A new board needs its first firmware once. After that, Logs offers **Update the 
 <details>
 <summary>First flash, with esptool</summary>
 
-1. Unzip the firmware zip from the release.
+1. Download `bootloader.bin`, `partitions.bin`, `boot_app0.bin` and `firmware.bin` from the release into one folder.
 2. Install esptool: on Windows `python -m pip install esptool`, on Linux `sudo apt install esptool`.
 3. Plug the board in and run in that folder:
 

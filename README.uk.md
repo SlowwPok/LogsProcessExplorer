@@ -63,7 +63,7 @@ Windows SmartScreen може попередити, бо інсталятор щ�
 <details>
 <summary>Перша прошивка через esptool</summary>
 
-1. Розпакуй zip із прошивкою з випуску.
+1. Завантаж з випуску `bootloader.bin`, `partitions.bin`, `boot_app0.bin` і `firmware.bin` в одну теку.
 2. Встанови esptool: на Windows `python -m pip install esptool`, на Linux `sudo apt install esptool`.
 3. Під’єднай плату й запусти в цій теці:
 

@@ -14,8 +14,8 @@
 <p align="center"><a href="README.md">English</a> | <b>Українська</b></p>
 
 <p align="center">
-  <img src="screenshots/phone-portrait.png" width="300" alt="Сторінка на телефоні: картки гри, процесора й відеокарти">
-  <img src="screenshots/history.png" width="460" alt="Історія: температура процесора й відеокарти за 30 хвилин">
+  <img src="screenshots/live.gif" width="300" alt="Сторінка на телефоні наживо: остання гра, картки процесора й відеокарти">
+  <img src="screenshots/overview.png" width="460" alt="Огляд у програмі: остання гра, що її стримувало, процесор, відеокарта й памʼять">
 </p>
 
 ## Навіщо
@@ -26,8 +26,7 @@
 - **Історія лишається твоєю.** Від останньої хвилини до 30 днів, тільки на твоєму ПК.
 
 <p align="center">
-  <img src="screenshots/report.png" width="380" alt="Звіт про гру: що її стримувало">
-  <img src="screenshots/system.png" width="380" alt="Програма: деталі й датчики ПК">
+  <img src="screenshots/app-tabs.gif" width="760" alt="Програма: Огляд, Історія за 30 хвилин і таблиця датчиків">
 </p>
 
 ## Що є

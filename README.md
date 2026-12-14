@@ -14,8 +14,8 @@
 <p align="center"><b>English</b> | <a href="README.uk.md">Українська</a></p>
 
 <p align="center">
-  <img src="screenshots/phone-portrait.png" width="300" alt="The phone page: game, CPU and GPU cards">
-  <img src="screenshots/history.png" width="460" alt="History: CPU and GPU temperature over 30 minutes">
+  <img src="screenshots/live.gif" width="300" alt="The phone page, live: last game, CPU and GPU cards">
+  <img src="screenshots/overview.png" width="460" alt="The app's Overview: last game, what held it back, CPU, GPU and memory">
 </p>
 
 ## Why
@@ -26,8 +26,7 @@
 - **History that stays yours.** From the last minute to 30 days, kept on your PC and nowhere else.
 
 <p align="center">
-  <img src="screenshots/report.png" width="380" alt="A game report: what held the game back">
-  <img src="screenshots/system.png" width="380" alt="The app: the PC's parts and sensors">
+  <img src="screenshots/app-tabs.gif" width="760" alt="The app: Overview, History over 30 minutes and the sensors table">
 </p>
 
 ## What you get

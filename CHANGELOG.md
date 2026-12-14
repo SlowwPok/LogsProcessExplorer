@@ -1,5 +1,27 @@
 # What's new
 
+## 0.1.507 (14 December 2026)
+
+Fixes from a full code and security review. After the app updates, press **Update the board** on the Device page.
+
+**Windows**
+- An update no longer stops at "Error opening file for writing: logs-service.exe". The installer waits for the old service to end, and ends only the copy in its own folder.
+- **Restart service** waits until the old service has really ended.
+- NVIDIA readings load the driver's library only from the driver's own folders.
+
+**Linux**
+- Only root and people's accounts can talk to the Logs service.
+- The Troubleshooting page no longer shows a network reading that waits forever.
+
+**Both**
+- If the app channel can't open at start, the service keeps trying.
+- Two settings changes at the same moment no longer overwrite each other.
+- A request whose answer got lost is not sent twice.
+
+**Board**
+- It moves to the backup network only after the main one has been gone for 20 seconds, and goes back to the main one when it returns.
+- The phone page also opens as `logs.fritz.box` on a FRITZ!Box.
+
 ## 0.1.490 (14 December 2026)
 
 The first release.
